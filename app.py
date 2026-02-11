@@ -1,7 +1,8 @@
 def menu():
     print("1. suma")
     print("2 resta")
-    print("3 salir")
+    print("3 división")
+    print("4 salir")
     op = input("Selecciona una opción: ")
     return op
 
@@ -10,6 +11,9 @@ def suma(a, b):
 
 def resta(a, b):
     return a - b
+
+def division(a, b):
+    return a / b
 
 if __name__ == "__main__":
     print("*** CALCULADORA ***")
@@ -28,6 +32,11 @@ if __name__ == "__main__":
             print(f"La resta de {a} - {b} = {resta(a, b)}")
 
         elif op == '3':
+            a = int(input("Ingresa el primer número => "))
+            b = int(input("Ingresa el segundo número => "))
+            print(f"La división de {a} / {b} = {division(a, b)}")
+
+        elif op == '4':
             print("*** B Y E ***")
             break
 
