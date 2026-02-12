@@ -7,6 +7,14 @@ def menu():
     op = input("Selecciona una opción: ")
     return op
 
+def leer_numero(mensaje):
+    while True:
+        valor = input(mensaje)
+        try:
+            return float(valor)
+        except ValueError:
+            print("*** Error: ingresa un número válido ***")
+
 def suma(a, b):
     return a + b
 
@@ -28,23 +36,23 @@ if __name__ == "__main__":
         op = menu()
 
         if op == '1':
-            a = int(input("Ingresa el primer número => "))
-            b = int(input("Ingresa el segundo número => "))
+            a = leer_numero("Ingresa el primer número => ")
+            b = leer_numero("Ingresa el segundo número => ")
             print(f"La suma de {a} + {b} = {suma(a, b)}")
 
         elif op == '2':
-            a = int(input("Ingresa el primer número => "))
-            b = int(input("Ingresa el segundo número => "))
+            a = leer_numero("Ingresa el primer número => ")
+            b = leer_numero("Ingresa el segundo número => ")
             print(f"La resta de {a} - {b} = {resta(a, b)}")
 
         elif op == '3':
-            a = int(input("Ingresa el primer número => "))
-            b = int(input("Ingresa el segundo número => "))
+            a = leer_numero("Ingresa el primer número => ")
+            b = leer_numero("Ingresa el segundo número => ")
             print(f"La división de {a} / {b} = {division(a, b)}")
 
         elif op == '4':
-            a = int(input("Ingresa el primer número => "))
-            b = int(input("Ingresa el segundo número => "))
+            a = leer_numero("Ingresa el primer número => ")
+            b = leer_numero("Ingresa el segundo número => ")
             print(f"La multiplicación de {a} * {b} = {multiplicacion(a, b)}")
 
         elif op == '5':
